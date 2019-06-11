@@ -35,3 +35,7 @@ In Console write:
 `aws s3 rb s3://<bucketname>` **Borra un bucket vacio**
 
 `aws s3 rb s3://<bucketname> --force` **Borra un bucket con información**
+
+`aws s3 rm s3://<bucketname>/<filename>` **Borra un archivo**
+
+`aws s3 rm s3://<bucketname>/<foldername>` **Borra todos los archivos de ese <foldername>**
